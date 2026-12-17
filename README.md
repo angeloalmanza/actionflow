@@ -14,6 +14,25 @@ ActionFlow è una piattaforma full-stack che usa l'AI per eliminare il lavoro ma
 
 ---
 
+## Screenshot
+
+### Kanban board
+Task estratti dall'AI, assegnati ai membri del team e trascinabili tra le colonne.
+
+![Kanban board](docs/screenshots/board.png)
+
+### Nuova riunione
+Incolli la trascrizione e l'AI estrae action items, assegnatari e scadenze.
+
+![Nuova riunione](docs/screenshots/meetings.png)
+
+### Dashboard
+Statistiche del workspace: riunioni processate, task per stato e task creati negli ultimi 7 giorni.
+
+![Dashboard](docs/screenshots/dashboard.png)
+
+---
+
 ## Come funziona
 
 ```

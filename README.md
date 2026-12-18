@@ -38,7 +38,7 @@ Statistiche del workspace: riunioni processate, task per stato e task creati neg
 ```
 1. Incolla la trascrizione della riunione
 2. Laravel dispatcha un Job in coda su database (risposta immediata)
-3. Il worker chiama Groq AI (llama-3.3-70b) con JSON mode
+3. Il worker chiama Groq AI (openai/gpt-oss-120b) con JSON mode
 4. L'AI estrae task, assegnatari e scadenze
 5. I task appaiono nel Kanban board — email inviata a ogni membro
 ```
